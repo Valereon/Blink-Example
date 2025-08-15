@@ -1,0 +1,15 @@
+#this is the blink system paths like the windows path or bash path
+path = [".\\src\\python\\compute.py", ".\\src\\python\\input.py", ".\\.blink\\bin\\Python-3.13.3\\pip\\pip.pyz", ".\\.blink\\bin\\Python-3.13.3\\python.exe", ".\\.blink\\bin\\NodeJS-24.0.0\\node-v24.0.0-win-x64\\node.exe", ".\\.blink\\bin\\NodeJS-24.0.0\\node-v24.0.0-win-x64\\npm.cmd"] # NEVER SHOULD BE ABSOULUTE
+fileSystemRoot = "D:\\Github\\GitHub\\BlinkOS\\blink-example" # ABSOULUTE
+langsInProject = [] # this is all langs like python and rust so it knows what to initilize
+targetPlatforms = ["windows"]
+
+# execution and fallback
+#AUTO: falls back to shell when blink command does not work
+#SHELL: runs always in the shell 
+#ASK:  when blink run fails asks if should run in the shell
+#BLINK: runs in the blink and if it fails then throws
+mode = "auto" # auto | shell | ask | blink     
+
+shellExecutable = "cmd.exe"
+extraShellArgs = "/c"

@@ -1,0 +1,27 @@
+{
+  "name": "blink-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/node/showcase/server.js",
+    "dev": "node src/node/showcase/server.js",
+    "test": "echo \"(No tests yet)\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Valereon/blink-example.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Valereon/blink-example/issues"
+  },
+  "homepage": "https://github.com/Valereon/blink-example#readme",
+  "dependencies": {
+  "axios": "^1.11.0",
+  "express": "^5.1.0",
+  "compression": "^1.7.4",
+  "morgan": "^1.10.0"
+  }
+}

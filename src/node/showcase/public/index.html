@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Showcase App</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Showcase App <small>Node.js Modular Demo</small></h1>
+    <nav>
+      <button id="toggleTheme" aria-label="Toggle theme">🌗</button>
+      <button id="loadPalette">Palette</button>
+      <button id="loadWeather">Weather</button>
+    </nav>
+  </header>
+  <main>
+    <section class="panel" id="palettePanel" hidden>
+      <h2>Generated Palette</h2>
+      <div id="paletteSwatches" class="swatches"></div>
+    </section>
+    <section class="panel" id="weatherPanel" hidden>
+      <h2>Current Weather</h2>
+      <div id="weatherData" class="weather"></div>
+    </section>
+    <section class="panel" id="aboutPanel">
+      <h2>About</h2>
+      <p>This mini app demonstrates routing, services, middleware, async calls, caching, and dynamic UI theming with plain HTML/CSS/JS.</p>
+    </section>
+  </main>
+  <footer class="app-footer">Built with Express <span id="uptime"></span></footer>
+  <script src="/js/app.js" type="module"></script>
+</body>
+</html>
