@@ -1,10 +1,4 @@
-# nothing should be absoulute
+# YOU MUST put every arg into its own string in a list, because of how the paths and stuff work this is the best way i found to do this. Also it looks nicer
+test = ["echo", "hello"]
 
-# run = "python .\\src\\python\\output.py"
-runInp = "python .\\src\\python\\input.py"
-runImp = "python .\\src\\python\\import.py"
-runArgs = "python .\\src\\python\\args.py"
-
-
-pip = "python .\\.blink\\bin\\python\\pip\\pip.pyz"
-npm = "npm.cmd"
+pip = [".\\.blink\\bin\\Python-3.12.0\\python.exe", ".\\.blink\\bin\\Python-3.12.0\\pip\\pip.pyz"]

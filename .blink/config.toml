@@ -1,15 +1,26 @@
-#this is the blink system paths like the windows path or bash path
-path = [".\\src\\python\\compute.py", ".\\src\\python\\input.py", ".\\.blink\\bin\\Python-3.13.3\\pip\\pip.pyz", ".\\.blink\\bin\\Python-3.13.3\\python.exe", ".\\.blink\\bin\\NodeJS-24.0.0\\node-v24.0.0-win-x64\\node.exe", ".\\.blink\\bin\\NodeJS-24.0.0\\node-v24.0.0-win-x64\\npm.cmd"] # NEVER SHOULD BE ABSOULUTE
-fileSystemRoot = "D:\\Github\\GitHub\\BlinkOS\\blink-example" # ABSOULUTE
-langsInProject = [] # this is all langs like python and rust so it knows what to initilize
-targetPlatforms = ["windows"]
+path = [".\\.blink\\bin\\Python-3.12.0\\pip\\pip.pyz", ".\\.blink\\bin\\Python-3.12.0\\python.exe", ".\\.blink\\bin\\NodeJS-22.21.0\\node-v22.21.0-win-x64\\node.exe", ".\\.blink\\bin\\NodeJS-22.21.0\\node-v22.21.0-win-x64\\npm.cmd"] # NEVER SHOULD BE ABSOLUTE
+fileSystemRoot = "D:\\Github\\GitHub\\BlinkOS\\blink-example1" # ABSOLUTE
+
 
 # execution and fallback
 #AUTO: falls back to shell when blink command does not work
 #SHELL: runs always in the shell 
 #ASK:  when blink run fails asks if should run in the shell
 #BLINK: runs in the blink and if it fails then throws
+# IF NONE OF THIS ARE CHOSEN, or if one is spelled incorrectly it will automatically assume "AUTO"
 mode = "auto" # auto | shell | ask | blink     
 
 shellExecutable = "cmd.exe"
 extraShellArgs = "/c"
+
+#Path Modification
+# this will allow you to append the ENTIRE blink path to the front or end of your current system path.
+# KEEP IN MIND!!!! this will only affect the current shell session none of this is permanent.
+# If you wish to get your original path back please restart your shell
+# THIS WILL ALSO NOT TAKE INTO ACCOUNT YOUR BUILD.TOML!
+#
+# 0: NONE will not append to your path at all
+# 1: PREPEND to your path so it will "blinkPath;%PATH%"
+# 2: POSTPEND to your path "%PATH%;blinkPath;"
+
+pathMode = 0
